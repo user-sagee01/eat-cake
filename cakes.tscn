@@ -1,0 +1,85 @@
+[gd_scene load_steps=18 format=3 uid="uid://eb6fd2pd8o38"]
+
+[ext_resource type="Texture2D" uid="uid://ctu61n7dnvqx4" path="res://images_4game/cake frames/frame_1.png" id="1_3gef1"]
+[ext_resource type="Texture2D" uid="uid://cuhxxfhbeiey3" path="res://images_4game/cake frames/frame_2.png" id="2_4rshd"]
+[ext_resource type="Texture2D" uid="uid://ddwvf3k8di7k1" path="res://images_4game/cake frames/frame_3.png" id="3_oechm"]
+[ext_resource type="Texture2D" uid="uid://cf5mskuh5sjfh" path="res://images_4game/cake frames/frame_4.png" id="4_x3tkn"]
+[ext_resource type="Texture2D" uid="uid://dtlnkih6mskwh" path="res://images_4game/cake frames/frame_5.png" id="5_huwo7"]
+[ext_resource type="Texture2D" uid="uid://bcclamgvypli4" path="res://images_4game/cake frames/frame_6.png" id="6_8np4n"]
+[ext_resource type="Texture2D" uid="uid://c5yujsnn0q7ov" path="res://images_4game/cake frames/frame_7.png" id="7_owu1u"]
+[ext_resource type="Texture2D" uid="uid://bd2gn3c1k3dcq" path="res://images_4game/cake frames/frame_8.png" id="8_klycs"]
+[ext_resource type="Texture2D" uid="uid://dicb5w4kdlnrb" path="res://images_4game/cake frames/frame_9.png" id="9_x0eq0"]
+[ext_resource type="Texture2D" uid="uid://c117x77q8yah" path="res://images_4game/cake frames/frame_10.png" id="10_wc8wr"]
+[ext_resource type="Texture2D" uid="uid://celu6pe6ry4fl" path="res://images_4game/cake frames/frame_11.png" id="11_sr34r"]
+[ext_resource type="Texture2D" uid="uid://dyhvdp0pp401w" path="res://images_4game/cake frames/frame_12.png" id="12_dehl2"]
+[ext_resource type="Texture2D" uid="uid://dxobhwxjfmfff" path="res://images_4game/cake frames/frame_13.png" id="13_bt4n8"]
+[ext_resource type="Texture2D" uid="uid://c1esabo8gmur6" path="res://images_4game/cake frames/frame_14.png" id="14_dwdf6"]
+[ext_resource type="Texture2D" uid="uid://bk7gvbvmiaxe1" path="res://images_4game/cake frames/frame_15.png" id="15_407rj"]
+[ext_resource type="Texture2D" uid="uid://dybt3a88axkyi" path="res://images_4game/cake frames/frame_16.png" id="16_7c1ty"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6qpsl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3gef1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_4rshd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_oechm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_x3tkn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_huwo7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_8np4n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_owu1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_klycs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_x0eq0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_wc8wr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_sr34r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_dehl2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_bt4n8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_dwdf6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_407rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_7c1ty")
+}],
+"loop": true,
+"name": &"spin",
+"speed": 5.0
+}]
+
+[node name="Coin" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_6qpsl")
+animation = &"spin"
+autoplay = "spin"
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
